@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Malhar",
+  "description": "Experience authentic Maharashtrian, Punjabi, Chinese & South Indian cuisine at Hotel Malhar, Bhusawal. Family restaurant with premium dining experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
